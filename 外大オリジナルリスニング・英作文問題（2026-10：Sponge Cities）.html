@@ -1,0 +1,1113 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="UTF-8">
+<title>外大オリジナルリスニング英作文問題 12（2026-10 Sponge Cities）</title>
+<style>
+@page { size: 210mm 297mm; margin: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { background-color: #ffffff; }
+@media (prefers-color-scheme: dark) {
+    html { background-color: #1f1f1f; }
+}
+body {
+    padding: 24px 0;
+    margin: 0 auto;
+    max-width: 1160px !important;
+    border: none !important;
+    background: transparent !important;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", Georgia, serif;
+    color: #1e293b;
+    font-size: 10.5pt;
+    line-height: 1.55;
+}
+.page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto 12px auto;
+    padding: 18mm 18mm 12mm 18mm;
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+@media screen and (max-width: 600px) {
+    body {
+        padding: 16px 0;
+    }
+    .page {
+        width: 100%;
+        margin: 0 auto 8px auto;
+        border: none;
+        padding: 12px 20px;
+    }
+}
+.page-content {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow: hidden;
+}
+.page-content > * + * {
+    margin-top: 20px;
+}
+.page-content > :is(h1, h2, h3, h4) + * {
+    margin-top: 8px;
+}
+.page-footer {
+    flex-shrink: 0;
+    margin-top: auto;
+    padding-top: 4mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8.5pt;
+    color: #64748b;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+@media print {
+    *, *::before, *::after {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    body { padding: 0; background: none; }
+    .page {
+        margin: 0;
+        border: none;
+        break-after: page;
+        page-break-after: always;
+    }
+    .page:last-child { break-after: auto; page-break-after: auto; }
+}
+[contenteditable]:focus { outline: none; }
+
+/* 試験ドキュメント専用スタイル */
+.sans {
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.en {
+    font-family: Georgia, "Times New Roman", serif;
+}
+.doc-header {
+    border-bottom: 2px solid #0f294a;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+.badge-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+.role-tag {
+    display: inline-block;
+    border: 1.5px solid #0f294a;
+    color: #0f294a;
+    font-weight: 700;
+    font-size: 9.5pt;
+    padding: 2px 10px;
+    letter-spacing: 0.08em;
+}
+.role-tag.instructor {
+    background-color: #0f294a;
+    color: #ffffff;
+}
+.test-code {
+    font-size: 9.5pt;
+    color: #334155;
+    font-weight: 600;
+}
+h1.exam-title {
+    font-size: 18pt;
+    color: #0f294a;
+    margin: 4px 0 2px 0;
+    line-height: 1.3;
+    font-weight: 700;
+}
+.exam-subtitle {
+    font-size: 13pt;
+    color: #1e3a8a;
+    font-weight: 700;
+    margin: 0;
+}
+h2 {
+    font-size: 12.5pt;
+    color: #0f294a;
+    border-left: 4px solid #0f294a;
+    padding-left: 10px;
+    margin: 22px 0 8px 0;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+h3 {
+    font-size: 11pt;
+    color: #1e293b;
+    margin: 14px 0 6px 0;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+p {
+    margin: 0 0 8px 0;
+}
+.instruction-box {
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+    padding: 12px 16px;
+}
+.instruction-list {
+    margin: 0;
+    padding-left: 1.4em;
+    font-size: 10pt;
+}
+.instruction-list li {
+    margin-bottom: 4px;
+}
+.encouragement {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #94a3b8;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #0f294a;
+}
+
+/* テーブル */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin-top: 6px;
+    margin-bottom: 12px;
+}
+th, td {
+    border: 1px solid #94a3b8;
+    padding: 6px 9px;
+    text-align: left;
+    vertical-align: top;
+}
+thead th {
+    background-color: #0f294a;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+.col-score {
+    width: 15%;
+    text-align: center;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.col-no {
+    width: 10%;
+    text-align: center;
+    font-weight: 700;
+}
+.col-stage {
+    width: 22%;
+    font-weight: 700;
+}
+
+/* リスニングメモ枠 */
+.memo-box {
+    border: 1.5px solid #334155;
+    padding: 14px 18px;
+    background-color: #ffffff;
+}
+.memo-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12.5pt;
+    font-weight: 700;
+    color: #0f294a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin: 0 0 10px 0;
+}
+.memo-box p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10.5pt;
+    line-height: 1.85;
+    margin-bottom: 6px;
+}
+.blank {
+    display: inline-block;
+    min-width: 115px;
+    border-bottom: 1px solid #0f294a;
+    text-align: center;
+    color: #0f294a;
+    font-weight: 700;
+    padding: 0 4px;
+    line-height: 1.2;
+}
+.memo-note {
+    font-size: 9pt;
+    color: #475569;
+    margin-top: 6px;
+}
+
+/* 設問ブロック */
+.question-block {
+    border: 1.5px solid #0f294a;
+    padding: 12px 16px;
+    margin-top: 12px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+.question-label {
+    font-weight: 700;
+    color: #0f294a;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    margin-bottom: 4px;
+}
+.prompt-en {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: 11pt;
+    color: #0f172a;
+    margin-top: 6px;
+    padding-left: 10px;
+    border-left: 3px solid #64748b;
+}
+
+/* 講師用解答・解説スタイル */
+.bullet-list {
+    margin: 4px 0 10px 0;
+    padding-left: 1.4em;
+    font-size: 10pt;
+}
+.bullet-list li {
+    margin-bottom: 4px;
+}
+.model-essay-box {
+    border: 1px solid #94a3b8;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+.model-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+.model-title {
+    font-weight: 700;
+    color: #0f294a;
+    font-size: 10.5pt;
+}
+.word-count {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #334155;
+}
+.essay-en p {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10pt;
+    line-height: 1.55;
+    text-indent: 1.2em;
+    margin-bottom: 6px;
+}
+.translation-ja {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #cbd5e1;
+    font-size: 9.5pt;
+    color: #334155;
+    line-height: 1.55;
+}
+.translation-ja p {
+    margin-bottom: 4px;
+}
+.script-box {
+    border: 1px solid #64748b;
+    background-color: #f8fafc;
+    padding: 12px 16px;
+    font-size: 9.8pt;
+    line-height: 1.65;
+}
+.script-en-box {
+    border: 1px solid #64748b;
+    background-color: #ffffff;
+    padding: 12px 16px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 9.8pt;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+.script-en-box p {
+    margin-bottom: 6px;
+}
+.ts {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 8.8pt;
+    color: #475569;
+    margin-right: 6px;
+}
+/* 1ページ区切り用スタイル */
+.spacer-page-inner {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #64748b;
+}
+.spacer-box {
+    border: 1px solid #cbd5e1;
+    padding: 20px 36px;
+    text-align: center;
+}
+.spacer-title {
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    font-size: 11pt;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: #475569;
+    margin-bottom: 6px;
+}
+.spacer-note {
+    font-size: 9pt;
+    color: #64748b;
+    margin: 0;
+}
+
+/* 自動ページ分割用ラッパー */
+.flow-section {
+    display: block;
+}
+.flow-section > * + * {
+    margin-top: 14px;
+}
+.flow-section > :is(h1, h2, h3, h4) + * {
+    margin-top: 6px;
+}
+.page-break-before {
+    break-before: page;
+    page-break-before: always;
+}
+
+/* 表紙スタイル */
+.cover-page {
+    height: 255mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid #0f294a;
+    padding: 24mm 20mm;
+    background-color: #ffffff;
+}
+.cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid #0f294a;
+    padding-bottom: 10px;
+}
+.cover-series {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #0f294a;
+    letter-spacing: 0.08em;
+}
+.cover-code {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #334155;
+}
+.cover-center {
+    text-align: center;
+    padding: 20px 0;
+}
+.cover-label {
+    display: inline-block;
+    border: 1.5px solid #0f294a;
+    color: #0f294a;
+    font-size: 10.5pt;
+    font-weight: 700;
+    padding: 4px 18px;
+    letter-spacing: 0.15em;
+    margin-bottom: 24px;
+}
+.cover-main-title {
+    font-size: 22pt;
+    font-weight: 700;
+    color: #0f294a;
+    line-height: 1.45;
+    margin: 0 0 18px 0;
+}
+.cover-topic {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18pt;
+    font-weight: 700;
+    color: #1e3a8a;
+    border-top: 1px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 14px 0;
+    margin: 0 auto;
+    width: 80%;
+}
+.cover-meta-table {
+    width: 85%;
+    margin: 28px auto 0 auto;
+    border-collapse: collapse;
+    font-size: 10.5pt;
+}
+.cover-meta-table th, .cover-meta-table td {
+    border: 1px solid #94a3b8;
+    padding: 8px 14px;
+}
+.cover-meta-table th {
+    width: 32%;
+    background-color: #f1f5f9;
+    color: #0f294a;
+    font-weight: 700;
+    text-align: center;
+}
+.cover-bottom {
+    border-top: 1px solid #94a3b8;
+    padding-top: 14px;
+    font-size: 9.5pt;
+    color: #334155;
+    text-align: center;
+}
+</style>
+<style data-bard-injected="true">
+@media screen {
+    html {
+        background-color: #ffffff;
+    }
+    body {
+        padding: 8px 0 24px 0;
+    }
+}
+@media screen and (prefers-color-scheme: dark) {
+    html {
+        background-color: #1f1f1f;
+    }
+}
+@media screen and (max-width: 600px) {
+    body {
+        padding: 4px 0 16px 0;
+        margin: 0 auto;
+    }
+}
+</style></head>
+<body>
+<div contenteditable="true">
+<section class="page">
+  <div class="page-content">
+
+    <!-- ==================== 表紙ページ ==================== -->
+    <div class="cover-page">
+      <div class="cover-top sans">
+        <span class="cover-series">東京外国語大学 対策演習教材</span>
+        <span class="cover-code">テスト用：2026-10</span>
+      </div>
+
+      <div class="cover-center">
+        <div class="cover-label sans">総合演習問題（問題・解答解説）</div>
+        <h1 class="cover-main-title sans">外大オリジナルリスニング英作文問題 12</h1>
+        <div class="cover-topic">Theme: Sponge Cities</div>
+
+        <table class="cover-meta-table sans">
+          <tbody>
+            <tr>
+              <th>試験時間</th>
+              <td><strong>55分</strong>（音声再生時間を含む）</td>
+            </tr>
+            <tr>
+              <th>出題形式</th>
+              <td>リスニングメモ空欄補充 ／ 要約（150語） ／ 意見論述（約250語）</td>
+            </tr>
+            <tr>
+              <th>音声再生回数</th>
+              <td>2回まで</td>
+            </tr>
+            <tr>
+              <th>収録内容</th>
+              <td>生徒用問題・採点基準 ／ 余白区切りページ ／ 講師用解答・解説・スクリプト</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cover-bottom sans">
+        ※次ページより【生徒用】問題が始まります。試験開始の合図があるまで開かないでください。
+      </div>
+    </div>
+
+    <!-- ==================== 生徒用セクション ==================== -->
+    <div class="flow-section page-break-before">
+      <div class="doc-header">
+        <div class="badge-row sans">
+          <span class="role-tag">生徒用</span>
+          <span class="test-code">テスト用：2026-10</span>
+        </div>
+        <h1 class="exam-title sans">外大オリジナルリスニング英作文問題 12</h1>
+        <p class="exam-subtitle en">Sponge Cities</p>
+      </div>
+
+      <div class="instruction-box sans">
+        <ul class="instruction-list">
+          <li><strong>試験時間は音声を含めて55分です。</strong>時間内に全ての解答を完了してください。</li>
+          <li>音声は<strong>2回まで</strong>再生可能です。メモを取りながら内容を要約し、英作文を作成してください。但し、必ずしもメモを参考にする必要はありません。</li>
+          <li><strong>音源URL：</strong><a href="https://youtu.be/nf-Yy3EuZi0?si=st0fJTQRdy_d5vGd" target="_blank" rel="noopener" contenteditable="false" style="color: #0f294a; word-break: break-all;">https://youtu.be/nf-Yy3EuZi0?si=st0fJTQRdy_d5vGd</a></li>
+          <li>YouTube音源のため、<strong>Braveブラウザ</strong>で再生すると広告がブロックされます（設定方法はこちらを参照：<a href="https://ibraved.com/brave-ad-delete/" target="_blank" rel="noopener" contenteditable="false" style="color: #0f294a; word-break: break-all;">https://ibraved.com/brave-ad-delete/</a>）。</li>
+          <li>動画の途中で<strong>スポンサーの紹介（デルタ航空）が流れますが、無視して</strong>本編の聞き取りを続けてください。</li>
+          <li>解答は、要約と自分の意見を含めて<strong>英語</strong>で書いてください。</li>
+          <li>時間が終了したら、解答を必ず終了し、それ以上書き進めないでください。</li>
+          <li>解答の最後に、<strong>書いた文字数</strong>を記載してください。</li>
+          <li>途中で不明点があっても質問はできません。不明点があった場合でも、本番の試験と同様に採点します。自分の理解に基づいて問題を解答してください。</li>
+          <li>添削を出す際は文字が「はっきり」映るように、かつ画像が横転していないように撮影して提出してください。</li>
+          <li>外大の採点基準を記載しておくので、その基準をもとに書いてみましょう！</li>
+        </ul>
+        <div class="encouragement">
+          ※できなくてもとりあえず時間内に「書き終える」ことを大切にしましょう。<br>
+          ※どんなにわからなくても基本・基礎を大切にしてください。
+        </div>
+      </div>
+
+      <h2>リスニングメモ・設問</h2>
+
+      <div class="memo-box">
+        <div class="memo-title">What makes a city &#34;spongy&#34;?</div>
+        <p><strong>Problem:</strong> Many cities lack the right <span class="blank">( 1 )</span> to face climate change. Pavement cannot <span class="blank">( 2 )</span>.</p>
+        <p>Urbanization can reduce <span class="blank">( 3 )</span>, but cities can also help to <span class="blank">( 4 )</span> it.</p>
+        <p><strong>China&#39;s pilot program (2015):</strong> to improve drainage and <span class="blank">( 5 )</span> by adding <span class="blank">( 6 )</span> to concrete pipes and dams.</p>
+        <p>Ideas came from <span class="blank">( 7 )</span>. Examples: vegetation beds, <span class="blank">( 8 )</span> pavement, and urban gardens.</p>
+        <p><strong>Limits:</strong> the design failed in Zhengzhou because of <span class="blank">( 9 )</span>. National standards are hard to enforce because conditions <span class="blank">( 10 )</span>. Large projects are expensive and need <span class="blank">( 11 )</span>.</p>
+        <p>Some US cities use existing <span class="blank">( 12 )</span>. Sponge cities alone cannot save us, but people can make cities <span class="blank">( 13 )</span>.</p>
+        <div class="memo-note sans">※空欄に入るのは1語とは限りません。</div>
+      </div>
+
+      <div class="question-block">
+        <div class="question-label">問題 1（要約）</div>
+        <p class="sans">上記のメモを参考に要約を <strong>150語</strong> で作成してください。</p>
+      </div>
+
+      <div class="question-block">
+        <div class="question-label">問題 2（意見論述）</div>
+        <p class="sans">下記の質問をもとに、<strong>250語程度</strong> のエッセイを書きなさい。</p>
+        <div class="prompt-en">Should Japanese cities invest more in natural infrastructure, such as sponge city designs, to cope with climate change?</div>
+      </div>
+
+      <h2>採点基準</h2>
+
+      <h3>1. 要約の採点基準</h3>
+      <table>
+        <thead>
+          <tr>
+            <th class="col-score">形式面（10点満点）</th>
+            <th>評価基準</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-score">9–10点</td>
+            <td>言語の運用能力が一貫して高い。構文の多様性があり、適切な語彙選択がなされている。ごく稀にしか誤りが見られない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">7–8点</td>
+            <td>言語運用能力が概ね適切である。構文にある程度の多様性が見られる。時折誤りがあるが、理解の妨げにはならない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">5–6点</td>
+            <td>文法・語彙に適切な箇所があるが、不安定な部分も多い。誤りが一定数あり、内容が部分的に不明瞭になることがある。</td>
+          </tr>
+          <tr>
+            <td class="col-score">3–4点</td>
+            <td>誤った語彙や構文が目立ち、全体の正確性に欠ける。誤りが蓄積しており、内容の理解が難しい箇所がある。</td>
+          </tr>
+          <tr>
+            <td class="col-score">1–2点</td>
+            <td>文法・構文の誤りが非常に多く、内容がほとんど伝わらない。文章が未完成または一貫性がない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">0点</td>
+            <td>回答がない、トピックをそのままコピーしている、または英語で書かれていない場合。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <thead>
+          <tr>
+            <th class="col-score">内容面（10点満点）</th>
+            <th>評価基準</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-score">9–10点</td>
+            <td>要点が明確で、すべての主要な内容が網羅されている。要約すべきポイントが正確に捉えられている。</td>
+          </tr>
+          <tr>
+            <td class="col-score">7–8点</td>
+            <td>大半の要点が含まれており、全体の流れが分かりやすい。一部省略があるものの、重要な内容は伝えられている。</td>
+          </tr>
+          <tr>
+            <td class="col-score">5–6点</td>
+            <td>一部の要点が抜けているか、要約が不完全。内容が分かりづらくなる箇所がある。</td>
+          </tr>
+          <tr>
+            <td class="col-score">3–4点</td>
+            <td>要点を十分に捉えていない。間違いや省略が多く、要約として機能していない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">1–2点</td>
+            <td>内容がほとんど伝わらず、要点が不明。意味の通らない箇所が大半を占める。</td>
+          </tr>
+          <tr>
+            <td class="col-score">0点</td>
+            <td>要点に一切触れていない、または内容が全く異なる。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>2. 意見文の採点基準</h3>
+      <table>
+        <thead>
+          <tr>
+            <th class="col-score">形式面（10点満点）</th>
+            <th>評価基準</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-score">9–10点</td>
+            <td>言語運用能力が一貫して高い。構文の多様性があり、適切な語彙選択がなされている。ごく稀にしか誤りが見られない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">7–8点</td>
+            <td>言語運用能力が概ね適切である。構文にある程度の多様性が見られる。時折誤りがあるが、理解の妨げにはならない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">5–6点</td>
+            <td>文法・語彙に適切な箇所があるが、不安定な部分も多い。誤りが一定数あり、内容が部分的に不明瞭になることがある。</td>
+          </tr>
+          <tr>
+            <td class="col-score">3–4点</td>
+            <td>誤った語彙や構文が目立ち、全体の正確性に欠ける。誤りが蓄積しており、内容の理解が難しい箇所がある。</td>
+          </tr>
+          <tr>
+            <td class="col-score">1–2点</td>
+            <td>文法・構文の誤りが非常に多く、内容がほとんど伝わらない。文章が未完成または一貫性がない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">0点</td>
+            <td>回答がない、トピックをそのままコピーしている、または英語で書かれていない場合。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <thead>
+          <tr>
+            <th class="col-score">内容面（10点満点）</th>
+            <th>評価基準</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-score">9–10点</td>
+            <td>問題提起に正確に答え、主張が明確である。主張を裏付ける適切な例が具体的に示されている。</td>
+          </tr>
+          <tr>
+            <td class="col-score">7–8点</td>
+            <td>主張は明確だが、一部の例が曖昧。全体的に一貫性があるが、内容の深さがやや不足している。</td>
+          </tr>
+          <tr>
+            <td class="col-score">5–6点</td>
+            <td>主張がやや弱く、サポートする例が不十分。内容が散漫で、重要な部分が見落とされている。</td>
+          </tr>
+          <tr>
+            <td class="col-score">3–4点</td>
+            <td>主張が明確でなく、具体例もほとんどない。内容が浅く、意見文としての構成が崩れている。</td>
+          </tr>
+          <tr>
+            <td class="col-score">1–2点</td>
+            <td>意見がほとんど提示されず、内容が無意味に近い。意味不明な箇所が多く、意見文として成り立っていない。</td>
+          </tr>
+          <tr>
+            <td class="col-score">0点</td>
+            <td>問題に全く答えていないか、内容が完全に不適切。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ==================== 1ページ分の間（区切りページ） ==================== -->
+    <div class="page-break-before" style="height: 255mm;">
+      <div class="spacer-page-inner">
+        <div class="spacer-box">
+          <div class="spacer-title">― 余白ページ（問題・解答区切り） ―</div>
+          <p class="spacer-note sans">次ページより【講師用】解答・解説・スクリプトが続きます。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 講師用セクション ==================== -->
+    <div class="flow-section page-break-before">
+      <div class="doc-header">
+        <div class="badge-row sans">
+          <span class="role-tag instructor">講師用</span>
+          <span class="test-code">テスト用：2026-10（解答・解説）</span>
+        </div>
+        <h1 class="exam-title sans">外大オリジナルリスニング英作文問題 12 解説書</h1>
+        <p class="exam-subtitle en">Sponge Cities</p>
+      </div>
+
+      <h2>回答のポイント・指導要領</h2>
+      <ul class="bullet-list sans">
+        <li><strong>時間配分の目安（計55分）：</strong>音声2回で約14分、要約17分、意見文20分、見直し4分</li>
+        <li><strong>要約の語数配分：</strong>問題提起 35語、取り組み 45語、限界 35語、対応と結論 35語</li>
+        <li><strong>聞き方：</strong>1回目は話全体の流れをつかみ、2回目でメモの空欄を埋めます。</li>
+        <li><strong>事前準備：</strong>メモのタイトルと空欄以外の部分から、話の展開を事前に予想します。</li>
+      </ul>
+
+      <h3>話の構成（解説・ポイント）</h3>
+      <table>
+        <thead>
+          <tr>
+            <th class="col-stage">段階</th>
+            <th>内容</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-stage">問題提起</td>
+            <td>都市は気候変動への備えが弱く、生物多様性にも影響を与える</td>
+          </tr>
+          <tr>
+            <td class="col-stage">解決策</td>
+            <td>スポンジシティ（自然の力で水を吸収し、生き物のすみかも作る）</td>
+          </tr>
+          <tr>
+            <td class="col-stage">限界</td>
+            <td>豪雨、全国基準の適用の難しさ、費用と土地</td>
+          </tr>
+          <tr>
+            <td class="col-stage">今後</td>
+            <td>既存の緑地の活用と、住民の行動</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>落とし穴（減点防止のポイント）</h3>
+      <ul class="bullet-list sans">
+        <li>テーマは「洪水対策」と「生物多様性」の2本立てです。片方だけにしないようにします。</li>
+        <li>スポンジシティは万能ではありません。「気候変動を解決できる」と書くと内容面の減点です。</li>
+        <li>気候変動と洪水の関係は「研究中」と述べられています。断定しすぎないようにします。</li>
+        <li>ナレーターと専門家の2人が話します。声が変わっても話の流れは続いています。</li>
+      </ul>
+
+      <h3>意見文の解説</h3>
+      <ul class="bullet-list sans">
+        <li>投資に賛成か反対か、立場を最初に明確にします。</li>
+        <li>理由は2〜3個にして、それぞれに具体例をつけます。</li>
+        <li>賛成の方が音声の内容を使えるので書きやすいです。反対なら「限界」の部分が材料になります。</li>
+        <li>設問は日本の都市についてなので、台風、ゲリラ豪雨、猛暑、土地の狭さなどに結びつけます。</li>
+      </ul>
+
+      <h2>メモの空欄の答え</h2>
+      <table>
+        <thead>
+          <tr>
+            <th class="col-no">No.</th>
+            <th style="width: 45%;">英語解答</th>
+            <th>日本語訳</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-no">1</td>
+            <td class="en"><strong>infrastructure</strong></td>
+            <td>インフラ</td>
+          </tr>
+          <tr>
+            <td class="col-no">2</td>
+            <td class="en"><strong>absorb water</strong></td>
+            <td>水を吸収する</td>
+          </tr>
+          <tr>
+            <td class="col-no">3</td>
+            <td class="en"><strong>biodiversity</strong></td>
+            <td>生物多様性</td>
+          </tr>
+          <tr>
+            <td class="col-no">4</td>
+            <td class="en"><strong>conserve</strong></td>
+            <td>保全する</td>
+          </tr>
+          <tr>
+            <td class="col-no">5</td>
+            <td class="en"><strong>flood prevention</strong></td>
+            <td>洪水防止</td>
+          </tr>
+          <tr>
+            <td class="col-no">6</td>
+            <td class="en"><strong>natural solutions</strong></td>
+            <td>自然を活用した解決策</td>
+          </tr>
+          <tr>
+            <td class="col-no">7</td>
+            <td class="en"><strong>ancient drainage systems</strong></td>
+            <td>古代の排水システム</td>
+          </tr>
+          <tr>
+            <td class="col-no">8</td>
+            <td class="en"><strong>permeable</strong></td>
+            <td>透水性の</td>
+          </tr>
+          <tr>
+            <td class="col-no">9</td>
+            <td class="en"><strong>historic rainfall</strong></td>
+            <td>記録的な豪雨</td>
+          </tr>
+          <tr>
+            <td class="col-no">10</td>
+            <td class="en"><strong>differ from city to city</strong></td>
+            <td>都市ごとに異なる</td>
+          </tr>
+          <tr>
+            <td class="col-no">11</td>
+            <td class="en"><strong>a lot of space</strong></td>
+            <td>広い土地</td>
+          </tr>
+          <tr>
+            <td class="col-no">12</td>
+            <td class="en"><strong>green space</strong></td>
+            <td>緑地</td>
+          </tr>
+          <tr>
+            <td class="col-no">13</td>
+            <td class="en"><strong>better</strong></td>
+            <td>より良く</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>模範解答例</h2>
+
+      <div class="model-essay-box">
+        <div class="model-header">
+          <span class="model-title">問題1：要約例</span>
+          <span class="word-count en">149 words</span>
+        </div>
+        <div class="essay-en">
+          <p>Climate change is exposing a weakness in modern cities: they often lack suitable infrastructure, and their paved surfaces cannot absorb water. Urban growth also destroys habitats, although cities can still help protect biodiversity.</p>
+          <p>One solution is the &#34;sponge city.&#34; In 2015, China began a pilot program that adds rain gardens, native trees, and permeable pavement to conventional pipes and dams. Inspired partly by ancient drainage methods, these projects help reduce flooding while providing homes for plants and animals.</p>
+          <p>However, they have limits. In 2021, extreme rainfall overwhelmed the system in Zhengzhou. National standards are also difficult to apply because local conditions vary, and large projects require considerable money and land.</p>
+          <p>Therefore, some American cities are making use of existing spaces, such as curbs and median strips. Although sponge cities alone cannot solve climate change, they can help people live with its effects, and residents can contribute to better cities.</p>
+        </div>
+        <div class="translation-ja sans">
+          <p><strong>【日本語訳】</strong></p>
+          <p>気候変動は、現代の都市の弱点を浮き彫りにしている。都市には適切なインフラがないことが多く、舗装された地面は水を吸収できない。都市の拡大は生息地も壊すが、それでも都市は生物多様性の保護に役立つことができる。</p>
+          <p>解決策の一つが「スポンジシティ」である。中国は2015年に試験事業を始め、従来の管やダムに、雨水を受け止める庭、在来の樹木、透水性舗装を加えた。古代の排水方法も参考にしたこれらの事業は、洪水の軽減に役立つとともに、動植物にすみかを提供する。</p>
+          <p>しかし限界もある。2021年には鄭州で、極端な豪雨が設備の能力を超えた。地域ごとに条件が違うため全国基準の適用は難しく、大規模な事業には多額の費用と土地が必要だ。</p>
+          <p>そのため、アメリカの一部の都市は、縁石沿いや中央分離帯などの既存の空間を活用している。スポンジシティだけで気候変動は解決できないが、その影響と共に暮らす助けにはなり、住民もより良い都市づくりに貢献できる。</p>
+        </div>
+      </div>
+
+      <div class="model-essay-box">
+        <div class="model-header">
+          <span class="model-title">問題2：意見文例 1（賛成：投資すべき）</span>
+          <span class="word-count en">229 words</span>
+        </div>
+        <div class="essay-en">
+          <p>Japanese cities should invest more in natural infrastructure, although it cannot replace traditional flood defenses.</p>
+          <p>First, it can reduce the pressure on drainage systems. Japan is frequently hit by typhoons and sudden heavy rain, while much of the ground in its large cities is covered with concrete and asphalt. If parking lots and sidewalks were made permeable, more rainwater would soak into the soil instead of rushing into sewers. This could give residents more time to evacuate.</p>
+          <p>Second, natural infrastructure benefits people even on sunny days. Concrete pipes are useful only when it rains, but trees and gardens provide shade and lower the temperature during Japan&#39;s increasingly hot summers. They also offer habitats for birds and insects, allowing children to experience nature near their homes.</p>
+          <p>Third, it does not necessarily require huge parks. Although land is limited and expensive in cities like Tokyo, small spaces can be used effectively. For example, schools could create rain gardens in their grounds, and local governments could plant vegetation on rooftops and along roads. Residents could also take part in looking after these areas, which would raise their awareness of disaster prevention.</p>
+          <p>In conclusion, Japanese cities should combine green spaces with pipes and dams. Natural solutions will not stop every flood, but they can make our cities safer and more comfortable to live in.</p>
+        </div>
+        <div class="translation-ja sans">
+          <p><strong>【日本語訳】</strong></p>
+          <p>日本の都市は、自然を活用したインフラにもっと投資すべきです。ただし、従来の洪水対策の代わりにはなりません。</p>
+          <p>第一に、排水設備への負担を減らせます。日本は台風や突然の豪雨にたびたび見舞われる一方、大都市の地面の多くはコンクリートやアスファルトに覆われています。駐車場や歩道を透水性にすれば、雨水は下水道に一気に流れ込まず、より多くが土に染み込みます。これにより、住民が避難する時間が増える可能性があります。</p>
+          <p>第二に、晴れた日にも恩恵があります。コンクリートの管が役立つのは雨の時だけですが、木々や庭は日陰を作り、ますます暑くなる日本の夏の気温を下げてくれます。鳥や虫のすみかにもなり、子どもは家の近くで自然に触れられます。</p>
+          <p>第三に、巨大な公園が必ず必要なわけではありません。東京のような都市では土地が限られ高価ですが、小さな空間も有効に使えます。例えば、学校は敷地に雨水を受け止める庭を作り、自治体は屋上や道路沿いに植物を植えられます。住民が手入れに参加すれば、防災意識も高まります。</p>
+          <p>結論として、日本の都市は緑地を管やダムと組み合わせるべきです。自然の力ですべての洪水は防げませんが、都市をより安全で快適にできます。</p>
+        </div>
+      </div>
+
+      <div class="model-essay-box">
+        <div class="model-header">
+          <span class="model-title">問題2：意見文例 2（反対：優先すべきではない）</span>
+          <span class="word-count en">229 words</span>
+        </div>
+        <div class="essay-en">
+          <p>Although green spaces are attractive, I do not think Japanese cities should make natural infrastructure a priority for further investment. Limited budgets should first go to more reliable measures.</p>
+          <p>First, natural infrastructure has a limited capacity. Gardens and permeable pavement may work during ordinary rain, but once the soil is full, they can absorb no more water. The flood in Zhengzhou showed that sponge city designs can fail during extreme rainfall. To protect lives, Japan should strengthen levees, underground reservoirs, and sewer systems, which can be designed to handle enormous amounts of water.</p>
+          <p>Second, land in Japanese cities is scarce. Creating large parks like the ones in China would require moving homes and businesses, which would be expensive and unpopular. Small gardens along streets are more realistic, but their effect on a major flood would probably be modest.</p>
+          <p>Third, natural facilities need constant care. Plants must be watered and trimmed, and permeable pavement can become blocked with dirt. As Japan&#39;s population ages and tax revenue falls in many areas, local governments may struggle to pay for this maintenance. The money could instead be used for evacuation shelters and early warning systems, which directly save lives.</p>
+          <p>In conclusion, natural infrastructure can be a useful addition, but it should not come first. Japanese cities should secure dependable protection before spending more on greener designs.</p>
+        </div>
+        <div class="translation-ja sans">
+          <p><strong>【日本語訳】</strong></p>
+          <p>緑地は魅力的ですが、日本の都市が自然活用型インフラを優先して投資を増やすべきだとは思いません。限られた予算は、まずより確実な対策に使うべきです。</p>
+          <p>第一に、自然のインフラには容量の限界があります。庭や透水性舗装は普通の雨には有効かもしれませんが、土が水でいっぱいになれば、それ以上吸収できません。鄭州の洪水は、極端な豪雨ではスポンジシティの設計が機能しなくなりうることを示しました。命を守るには、大量の水に対応するよう設計できる堤防、地下調節池、下水道を強化すべきです。</p>
+          <p>第二に、日本の都市は土地が不足しています。中国のような大きな公園を作るには住宅や店舗の移転が必要で、費用がかかり、反発も招きます。道路沿いの小さな庭はより現実的ですが、大規模な洪水への効果はおそらく小さいでしょう。</p>
+          <p>第三に、自然の設備には絶え間ない手入れが必要です。植物には水やりや剪定が欠かせず、透水性舗装は土で目詰まりすることがあります。高齢化が進み、多くの地域で税収が減る中、自治体は維持費の負担に苦しむかもしれません。そのお金は、命を直接救う避難所や早期警報システムに使えます。</p>
+          <p>結論として、自然のインフラは有用な補助にはなりますが、最優先にすべきではありません。日本の都市は、緑の設計にさらに費用をかける前に、信頼できる防御を確保すべきです。</p>
+        </div>
+      </div>
+
+      <h2>トレーニングのポイント</h2>
+      <ul class="bullet-list sans">
+        <li>音声を聞き直し、「問題→解決策→限界→今後」を矢印で図にします。</li>
+        <li>都市名（Nanchang、Wuhan、Zhengzhouなど）と、その都市の話の内容を線で結びます。</li>
+        <li><span class="en">permeable</span>、<span class="en">drainage</span>、<span class="en">biodiversity</span>、<span class="en">infrastructure</span> を音読し、音で認識できるようにします。</li>
+        <li>書いた意見文と反対の立場で、理由を3つ、5分で挙げます。</li>
+      </ul>
+
+      <h2>リスニングスクリプト</h2>
+
+      <h3>英語原文スクリプト</h3>
+      <div class="script-en-box">
+        <p><span class="ts">00:02</span>This isn&#39;t a forest. Not really. It&#39;s actually an urban park in the densely populated city of Nanchang, China. Filled with birds, native trees... and volcanic rock on 137 acres of urban land. It&#39;s called a sponge city. And it&#39;s a type of natural infrastructure that architects around the world are designing to help us combat and withstand a changing climate. So what does it mean for a city to become spongy?</p>
+        <p><span class="ts">00:38</span>This video is presented by Delta Airlines.</p>
+        <p><span class="ts">00:42</span>Today, like everywhere else on the globe cities are feeling the effects of climate change. And they often don&#39;t have the right infrastructure to help them survive its impacts. Some neighborhoods in Houston don&#39;t have enough trees to provide shade and relief from rising temperatures. Meanwhile, rising sea levels threaten coastal cities, like Mumbai and Seoul that don&#39;t often have the infrastructure to handle more frequent flooding. This is only made worse by the fact that cities are covered with pavement and other surfaces that can&#39;t absorb water.</p>
+        <p><span class="ts">01:13</span>Urbanization changes habitat. So, when you build on a place it removes vegetation and alters hydrology. That&#39;s Dr. Charlie Nilon. He told me that cities play a complicated role in the climate crisis... especially when it comes to maintaining biodiversity. Biodiversity is, simply put the total number of plants and animals that occur someplace.</p>
+        <p><span class="ts">01:39</span>Biodiversity is one of our main support systems for human life on earth. We rely on natural ecosystems full of diverse plants, animals, and organisms for essential things like clean water, food, and medicine. And biodiversity is critical to defending the Earth against climate change. We need healthy forests to absorb carbon dioxide from the air and enough native plants for pollinators to help crops flourish. But studies show that as urban expansion continues it can drive habitat losses that directly put some species in danger... profoundly impacting global biodiversity.</p>
+        <p><span class="ts">02:16</span>Cities have a big impact on what happens locally. Cities capture a significant number of plant and animal species... which are native. So that, even in cities, there&#39;s a significant amount of biodiversity. Which means they can play a role in saving these local plant and animal species. The really important thing to think about is not so much how urbanization... reduces biodiversity, but really how in cities you can conserve biodiversity.</p>
+        <p><span class="ts">02:43</span>One way to do this is by creating environments where nature can flourish. Environments that can also help cities soak up excess water. And that&#39;s where sponge cities come in. In 2015, China launched a sponge city pilot program in 30 cities across the country. The goal of the program was to coordinate and promote the construction of sponge cities... which would improve urban drainage and flood prevention and create a diverse biological environment. Architects did this by supplementing the existing grey infrastructure that relied on concrete pipes and dams with natural solutions like gardens that are designed to capture rain and native trees that suck up excess water through their roots.</p>
+        <p><span class="ts">03:27</span>In China, these ideas were taken from ancient drainage systems. That&#39;s because for centuries Chinese cities actually handled water pretty well in part because they were built with nature in mind. A study from the scientific journal Water recreated some of these old practices. Building roofs designed with sloped eaves allowed rainwater to fall onto the permeable pavement below... and exterior walls were lined with flowers and trees to absorb rain and stormwater. Today, natural solutions like these have been reimplemented in major cities across China.</p>
+        <p><span class="ts">04:04</span>In Qian’an, a sewage pipe was replaced with this natural infiltration system... that uses vegetation beds to purify storm and rainwater. Shanghai replaced concrete roads and sidewalks with this permeable pavement which is lined with vegetation to absorb excess water into the soil underground. And across Wuhan, dozens of urban gardens like these were planted to absorb water before it overwhelms communities. Most of these projects rely on introducing vegetation in an urban area to soak up excess water.</p>
+        <p><span class="ts">04:37</span>This is a really great way to handle flooding and it also supports urban biodiversity. Because you&#39;re providing habitat for additional groups... Plant and animal species. Sometimes you can restore habitats that have been lost. Despite these benefits, sponge cities can&#39;t fix everything. The connection between climate change and flooding is still being studied. But when floods do happen these spongy cities are only able to absorb excess water up to a certain point. In 2021, sponge city designs in Zhengzhou failed when historic rainfall drenched the city. More than 300 people died from the catastrophic flooding.</p>
+        <p><span class="ts">05:15</span>There are other limitations, too. One review of sponge cities in Guian New District found that national standards and codes for spongy infrastructure are really difficult to enforce because climate, hydrology, and even socio-economics are vastly different from one city to the next. So what might work in some cities won&#39;t necessarily solve climate-related problems in others. Plus, ambitious sponge city designs like the sprawling parks built in China are expensive and require a lot of space... which most cities don&#39;t have.</p>
+        <p><span class="ts">05:47</span>So some US cities experimenting with natural infrastructure like LA and Boston are using the green space they already have. By trying things like planting vegetation on curbs... and creating green spaces along median strips. One type of city design certainly won&#39;t save us from climate change... but they can make a difference in how we live with it. We often talk about biodiversity like it&#39;s far away, but it&#39;s actually right there. And I think the more that people understand that the kinds of things they do around where they live that really matters. People can do things to change cities. They can do things to make cities different. They can do things to make cities better.</p>
+      </div>
+
+      <h3>スクリプトの日本語訳</h3>
+      <div class="script-box sans">
+        <p>これは森ではありません。実際には違います。人口が密集する中国の南昌市にある都市公園です。137エーカー（約55ヘクタール）の都市の土地に、鳥、在来の樹木、火山岩があふれています。これは「スポンジシティ」と呼ばれ、変わりゆく気候に立ち向かい、耐えるために、世界中の建築家が設計している自然のインフラの一種です。では、都市が「スポンジのようになる」とはどういうことでしょうか。</p>
+        <p>（この動画はデルタ航空の提供です。）</p>
+        <p>今日、世界のほかの場所と同じく、都市も気候変動の影響を受けています。しかも、その影響を乗り切る適切なインフラがないことがよくあります。ヒューストンの一部の地域には、気温の上昇をしのぐ日陰を作る木が足りません。一方、ムンバイやソウルのような沿岸都市は海面上昇に脅かされていますが、増える洪水に対応するインフラが整っていないことが多いのです。都市が舗装など水を吸収できない表面に覆われていることが、事態をさらに悪化させています。</p>
+        <p>「都市化は生息地を変えます。ある場所に建物を建てると、植生が失われ、水の流れ方が変わるのです」。そう語るのはチャーリー・ナイロン博士です。博士によると、都市は気候危機において、とくに生物多様性の維持に関して複雑な役割を果たしています。「生物多様性とは、簡単に言えば、ある場所に存在する動植物の総数です」</p>
+        <p>生物多様性は、地球上の人間の生活を支える主要な仕組みの一つです。私たちは、きれいな水、食料、薬といった不可欠なものを、多様な動植物や生物に満ちた自然の生態系に頼っています。気候変動から地球を守るためにも欠かせません。大気中の二酸化炭素を吸収する健全な森と、花粉を運ぶ生き物が作物の実りを助けられるだけの在来植物が必要です。しかし研究によれば、都市の拡大が続くと生息地が失われ、一部の種が直接危険にさらされ、地球全体の生物多様性に深刻な影響が出る可能性があります。</p>
+        <p>「都市は地域で起こることに大きな影響を与えます。都市にはかなりの数の在来の動植物がいます。ですから、都市の中にもかなりの生物多様性があるのです」。つまり都市は、地域の動植物を救う役割を担えます。「本当に大切なのは、都市化がどう生物多様性を減らすかよりも、都市の中でどう保全できるかを考えることです」</p>
+        <p>その方法の一つが、自然が豊かに育つ環境を作ることです。そうした環境は、都市が余分な水を吸収する助けにもなります。そこで登場するのがスポンジシティです。2015年、中国は全国30都市でスポンジシティの試験事業を始めました。目的は建設を調整・推進し、都市の排水と洪水防止を改善して、多様な生物環境を作ることでした。建築家は、コンクリート管やダムに頼る既存の「灰色のインフラ」を、雨水を受け止める庭や、根から余分な水を吸い上げる在来の樹木といった自然の解決策で補いました。</p>
+        <p>中国では、これらの発想は古代の排水システムから取り入れられました。何世紀もの間、中国の都市は自然を考慮して造られたこともあり、水をうまく処理していたのです。科学誌『Water』の研究は、こうした昔の方法の一部を再現しました。傾斜した軒を持つ屋根は雨水を下の透水性の舗装に落とし、外壁沿いには雨水を吸収する花や木が並んでいました。今日、このような自然の解決策が中国の主要都市で再び導入されています。</p>
+        <p>遷安では、下水管が、植栽帯で雨水を浄化する自然の浸透システムに置き換えられました。上海では、コンクリートの道路や歩道が透水性舗装に変わり、沿道の植物が余分な水を地中の土へ吸収します。武漢の各地には、水が地域にあふれる前に吸収するための都市庭園が何十か所も作られました。こうした事業の多くは、都市に植物を取り入れて余分な水を吸収するものです。</p>
+        <p>「これは洪水に対処する非常に良い方法で、都市の生物多様性も支えます。さらに多くの種類の動植物にすみかを提供するからです。失われた生息地を回復できることもあります」</p>
+        <p>こうした利点があっても、スポンジシティですべてが解決するわけではありません。気候変動と洪水の関係はまだ研究中です。そして洪水が起きたとき、吸収できる水には限度があります。2021年、鄭州では歴史的な豪雨に見舞われ、スポンジシティの設計は機能しませんでした。壊滅的な洪水で300人以上が亡くなりました。</p>
+        <p>ほかにも限界があります。貴安新区のスポンジシティを検証したある研究では、気候、水の条件、さらには社会経済の状況が都市ごとに大きく異なるため、全国的な基準や規定を適用するのは非常に難しいことがわかりました。ある都市で有効な方法が、別の都市の気候問題を解決するとは限りません。また、中国の広大な公園のような意欲的な設計は費用がかかり、多くの都市にはない広い土地が必要です。</p>
+        <p>そのため、自然のインフラを試みているロサンゼルスやボストンなどのアメリカの都市は、すでにある緑地を活用しています。縁石沿いに植物を植えたり、中央分離帯に緑の空間を作ったりしています。一つの都市設計だけで気候変動から救われることはありませんが、気候変動と共にどう暮らすかには違いをもたらせます。</p>
+        <p>「私たちは生物多様性を遠くのもののように話しがちですが、実はすぐそこにあります。住んでいる場所の周りでの行動が本当に大切だと、より多くの人に理解してほしいです。人は都市を変られます。違うものにできます。より良くできるのです」</p>
+      </div>
+    </div>
+
+  </div>
+  <footer class="page-footer">
+    <span>外大オリジナルリスニング英作文問題 12（2026-10：Sponge Cities）</span>
+    <span>Page 1 of 1</span>
+  </footer>
+</section>
+</div>
+
+<script data-bard-injected="true" data-bard-page-paginator="true">'use strict';(function(){function E(a){return a.classList&&a.classList.contains("page")&&!(a.parentElement&&a.parentElement.closest(".page"))}function u(){return Array.from(r.querySelectorAll(".page")).filter(E)}function v(a){return a.querySelector(":scope > .page-content")}function t(a){return a.scrollHeight-a.clientHeight<=1}function F(a){return a&&a.children.length&&a.clientHeight?(a.lastElementChild.getBoundingClientRect().bottom-a.getBoundingClientRect().top)/a.clientHeight:0}function Q(a,b){var c=
+[[1E3,"m"],[900,"cm"],[500,"d"],[400,"cd"],[100,"c"],[90,"xc"],[50,"l"],[40,"xl"],[10,"x"],[9,"ix"],[5,"v"],[4,"iv"],[1,"i"]],d="";for(let [e,f]of c)for(;a>=e;)d+=f,a-=e;return b?d.toUpperCase():d}function R(a){var b=[];a=[...a];var c=0,d=0,e=[];for(var f of a)e.push(d),d+=f.length;for(e.push(d);c<a.length;)if(f=x.get(a[c])){d=c;for(var g=0;d<a.length&&x.get(a[d])&&x.get(a[d]).nu===f.nu;)g=g*10+x.get(a[d]).v,d++;b.push({start:e[c],end:e[d],value:g,kind:"dec",nu:f.nu});c=d}else if(!/[ivxlcdm]/i.test(a[c])||
+c!==0&&/\p{L}/u.test(a[c-1]))c++;else{for(g=c;g<a.length&&/[ivxlcdm]/i.test(a[g]);)g++;let h=a.slice(c,g).join("");if((g===a.length||!/\p{L}/u.test(a[g]))&&S.test(h)&&h.length>0){f=b;d=f.push;c=e[c];var k=e[g];let m={i:1,v:5,x:10,l:50,c:100,d:500,m:1E3},l=0,n=h.toLowerCase();for(let q=0;q<n.length;q++){let p=m[n[q]];l+=p<(m[n[q+1]]||0)?-p:p}d.call(f,{start:c,end:k,value:l,kind:"roman",upper:h===h.toUpperCase()})}c=g}return b}function z(a){return a.querySelector(":scope > .page-footer, :scope > footer")}
+function G(a){a=r.createTreeWalker(a,NodeFilter.SHOW_TEXT);for(var b=[],c="",d;d=a.nextNode();){let e=d.nodeValue,f=0;for(let g of R(e))c+=e.slice(f,g.start)+"#",f=g.end,b.push(Object.assign(g,{node:d}));c+=e.slice(f)}return{toks:b,skeleton:c.replace(/\s+/g," ").trim()}}function A(a,b,c){return b==="right"?a.length-1-c:c}function H(a,b){if(!b||b.node!==a.node)return null;var c=a.node.nodeValue;return a.start<b.start?c.slice(a.end,b.start):c.slice(b.end,a.start)}function I(a){return a!==null&&a.length<=
+12&&!/[\u2014\u2013\u2022|]|page|p\u00e1g|seite|sec|part/i.test(a)}function T(a){var b=[];a.forEach((f,g)=>{(f=z(f))&&b.push(Object.assign({pos:g},G(f)))});if(!b.length||b.some(f=>f.toks.length===0))return null;var c=Math.min(...b.map(f=>f.toks.length)),d=b.length===1?[1]:[1,-1];for(let f of["right","left"])for(let g=0;g<c;g++){let k=b.map(l=>l.toks[A(l.toks,f,g)]);if(!k.every(l=>l.kind===k[0].kind&&l.nu===k[0].nu))continue;let h=k.map((l,n)=>l.value-(b[n].pos+1));if(!h.every(l=>l===h[0]))continue;
+let m=h[0];if(b.length===1&&m!==0)continue;if(b.length===1){var e=A(b[0].toks,f,g);let l=b[0].toks[e-1],n=b[0].toks[e+1];if(l&&l.value===1&&(!n||n.value!==1)&&I(H(l,b[0].toks[e])))continue}c=0;e=null;for(let l of d){if(!b.every(q=>{var p=A(q.toks,f,g)+l;return(q=q.toks[p])&&q.value===a.length+m}))continue;let n=b.map(q=>{var p=A(q.toks,f,g);return H(q.toks[p],q.toks[p+l])});if(n.every(q=>q!==null&&q===n[0])&&I(n[0])){c=l;e=n[0];break}}return{align:f,r:g,totalRel:c,k:m,sep:e,kind:k[0].kind,nu:k[0].nu||
+null}}return null}function U(a){var b=u(),c=b.length+a.k,d=0;b.forEach((e,f)=>{e=z(e);if(!e)return;({toks:e}=G(e));var g=A(e,a.align,a.r);if(e[g]){f=[[e[g],f+1+a.k]];a.totalRel&&e[g+a.totalRel]&&f.push([e[g+a.totalRel],c]);f.sort((k,h)=>h[0].start-k[0].start);for(let [k,h]of f)f=k.node.nodeValue,e=f.slice(0,k.start),g=k.kind==="roman"?Q(h,k.upper):(new Intl.NumberFormat("en-u-nu-"+k.nu,{useGrouping:!1})).format(h),e=e+g+f.slice(k.end),e!==f&&(k.node.nodeValue=e,d++)}});return d}function V(a){return a.tHead?
+a.tHead:(a=(a=a.tBodies[0])&&a.rows[0])&&Array.from(a.cells).every(b=>b.tagName==="TH")?a:null}function W(a){for(var b=0;b<8&&a;b++){if(a.tagName==="TABLE")return(b=a.tBodies[0])&&b.rows.length>1?{kind:"table",table:a,body:b}:null;if(a.children.length>1){b=a.firstElementChild.getBoundingClientRect();if(a.lastElementChild.getBoundingClientRect().top>=b.bottom-4)return{kind:"container",el:a};if(Array.from(a.children).some(c=>{if(c.children.length<=1)return!1;var d=c.firstElementChild.getBoundingClientRect();
+return c.lastElementChild.getBoundingClientRect().top>=d.bottom-4}))return{kind:"multicol",el:a};break}a=a.firstElementChild}return null}function B(a,b,c){for(var d=[];b&&b!==a;b=b.parentElement)d.unshift(b);if(!d.length)return{top:c,inner:c};b=a=null;for(let e of d)d=e.cloneNode(!1),d.removeAttribute("id"),a?b.appendChild(d):(a=d,c.insertBefore(d,c.firstChild)),b=d;return{top:a,inner:b}}function w(a){return a?X.test(a.tagName)?!0:a.children.length<=3&&a.querySelector("h1, h2, h3, h4, h5, h6")?a.getBoundingClientRect().height<=
+64:!1:!1}function Y(a,b,c,d){var e=0;for(let g=0;g<2E3&&!t(c)&&a.children.length>0;g++){let k=a.lastElementChild,h=a.children.length===1;var f;(f=h)||(f=c,f=(k.getBoundingClientRect().top-f.getBoundingClientRect().top)/f.clientHeight<.85);if(f){f=J(a,k,b,c);if(f.m){e+=f.m;if(d&&f.kind)for(let m of f.kind.split("+"))d.add(m);continue}if(h)break}b.insertBefore(k,b.firstChild);e++;for(d&&d.add("nested");a.children.length>1&&w(a.lastElementChild);)b.insertBefore(a.lastElementChild,b.firstChild),e++}return e}
+function J(a,b,c,d){d=d||a;var e=W(b);if(!e)return{m:0};if(e.kind==="table"){var f=V(e.table),g=f&&f.parentElement===e.body?2:1;let {top:n,inner:q}=B(a,e.table.parentElement,c);var k=e.table.cloneNode(!1);k.removeAttribute("id");e.table.tHead&&k.appendChild(e.table.tHead.cloneNode(!0));b=e.body.cloneNode(!1);var h=null;f&&f.parentElement===e.body&&(h=f.cloneNode(!0),b.appendChild(h));k.appendChild(b);for(f=0;!t(d)&&e.body.rows.length>g;)b.insertBefore(e.body.rows[e.body.rows.length-1],h?h.nextSibling:
+b.firstChild),f++;if(f&&(t(d)||a.children.length===1))return q.insertBefore(k,q.firstChild),{m:f,kind:"table-rows"};if(f)for(d=h?1:0;b.rows.length>d;)e.body.appendChild(b.rows[d]);n!==c&&n.remove();return{m:0}}if(e.kind==="multicol"){b=Array.from(e.el.children);let {top:n,inner:q}=B(a,e.el,c);e=b.map(p=>{p=p.cloneNode(!1);p.removeAttribute("id");q.appendChild(p);return p});g=0;a=a.children.length===1||Array.from(a.children).slice(0,-1).every(w);for(k=0;k<2E3&&!t(d);k++){h=-1;f=-Infinity;for(let p=
+0;p<b.length;p++){if(b[p].children.length<=(a?1:0))continue;let K=b[p].lastElementChild.getBoundingClientRect().bottom;K>f&&(f=K,h=p)}if(h<0)break;f=b[h];h=e[h];h.insertBefore(f.lastElementChild,h.firstChild);for(g++;f.children.length>0&&w(f.lastElementChild);)h.insertBefore(f.lastElementChild,h.firstChild),g++}k=b.some(p=>p.children.length>0);if(g&&k&&(t(d)||a))return{m:g,kind:"multicol"};if(g)for(d=0;d<b.length;d++)for(;e[d].firstElementChild;)b[d].appendChild(e[d].firstElementChild);n!==c&&n.remove();
+return{m:0}}var {top:m,inner:l}=B(a,e.el,c);g=new Set;b=Y(e.el,l,d,g);a=a.children.length===1||Array.from(a.children).slice(0,-1).every(w);if(b&&(t(d)||a))return e.el.tagName==="OL"&&(c=parseInt(e.el.getAttribute("start")||"1",10),l.setAttribute("start",String(c+e.el.children.length))),c=g.size?Array.from(g).join("+"):"nested",{m:b,kind:c};if(b)for(;l.firstElementChild;)e.el.appendChild(l.firstElementChild);m!==c&&m.remove();return{m:0}}function Z(a){var b=v(a),c=a.cloneNode(!1);c.removeAttribute("id");
+c.setAttribute("data-paginated","true");var d=b.cloneNode(!1);d.removeAttribute("id");c.appendChild(d);var e=z(a);e&&c.appendChild(e.cloneNode(!0));a.parentNode.insertBefore(c,a.nextSibling);a=0;e=new Set;for(let f=0;f<2E3&&!t(b)&&b.lastElementChild;f++){let g=b.lastElementChild,k=b.children.length===1||Array.from(b.children).slice(0,-1).every(w);if(k||(g.getBoundingClientRect().top-b.getBoundingClientRect().top)/b.clientHeight<.85){let h=J(b,g,d,b);if(h.m){a+=h.m;for(let m of h.kind.split("+"))e.add(m);
+continue}if(k)break}d.insertBefore(g,d.firstChild);a++;for(e.add("blocks");b.children.length>1&&w(b.lastElementChild);)d.insertBefore(b.lastElementChild,d.firstChild),a++}return a===0||d.childNodes.length===0?(c.remove(),{split:!1,kind:"unsplittable"}):{split:!0,kind:Array.from(e).join("+"),stillOverflowsPx:b.scrollHeight-b.clientHeight}}function L(a,b){var c=v(a);if(!c)return 0;for(var d=0;F(c)<.6;){let f=u()[b+1];var e=a;if(!(e&&f&&e.parentNode===f.parentNode&&e.getAttribute("class")===f.getAttribute("class")&&
+!!z(e)===!!z(f)&&v(e)&&v(f)))break;for(e=v(f);e.firstChild;)c.appendChild(e.firstChild);f.remove();d++}return d}function C(a){var b=v(a);if(!b||b.scrollHeight-b.clientHeight>165)return!1;var c=r.defaultView||window,d=c.getComputedStyle(a),e=a.style.paddingTop,f=a.style.paddingBottom,g=b.style.lineHeight,k=Array.from(b.children).slice(1),h=k.map(l=>l.style.marginTop);parseFloat(d.paddingTop)>46&&(a.style.paddingTop="12mm");parseFloat(d.paddingBottom)>31&&(a.style.paddingBottom="8mm");k.forEach(l=>
+{!w(l.previousElementSibling)&&parseFloat(c.getComputedStyle(l).marginTop)>10&&(l.style.marginTop="10px")});if(t(b))return!0;d=Array.from(b.querySelectorAll("th, td"));var m=d.map(l=>[l.style.paddingTop,l.style.paddingBottom]);b.style.lineHeight="1.32";d.forEach(l=>{var n=c.getComputedStyle(l);parseFloat(n.paddingTop)>4&&(l.style.paddingTop="4px");parseFloat(n.paddingBottom)>4&&(l.style.paddingBottom="4px")});if(t(b))return!0;b.style.lineHeight=g;d.forEach((l,n)=>{l.style.paddingTop=m[n][0];l.style.paddingBottom=
+m[n][1]});a.style.paddingTop=e;a.style.paddingBottom=f;k.forEach((l,n)=>{l.style.marginTop=h[n]});return!1}async function D(){r.fonts&&r.fonts.ready&&await r.fonts.ready;await Promise.all(Array.from(r.images).map(a=>a.complete?null:new Promise(b=>{a.onload=a.onerror=b})))}function aa(){var a=0;for(let b of Array.from(r.querySelectorAll(".page-content"))){let c=b.clientWidth;if(c)for(let d of Array.from(b.querySelectorAll("table"))){let e=!1,f=()=>d.getBoundingClientRect().width>c+1||d.scrollWidth>
+c+1,g=()=>{var k=Array.from(d.querySelectorAll("th"));return k.length<3||!k.some(h=>(r.defaultView||window).getComputedStyle(h).whiteSpace==="nowrap")?!1:Array.from(d.rows[0]?d.rows[0].cells:[]).some(h=>h.getBoundingClientRect().width<130&&h.innerText.trim().length>20)};if(f()||g())d.querySelectorAll("th").forEach(k=>{k.style.whiteSpace="normal"}),e=!0;f()&&(d.querySelectorAll("td").forEach(k=>{(r.defaultView||window).getComputedStyle(k).whiteSpace==="nowrap"&&k.innerText.trim().length>12&&(k.style.whiteSpace=
+"normal")}),e=!0);f()&&(d.style.width="100%",d.style.tableLayout="fixed",d.querySelectorAll("th, td").forEach(k=>{k.style.overflowWrap="break-word";k.style.wordBreak="break-word"}),e=!0);e&&a++}}return a}async function M(a){r=a||document;await D();a=aa();var b=u();a={pagesBefore:b.length,splits:[],merged:0,tablesFitted:a,unsplittable:0,scheme:null,footersRewritten:0};if(!b.length)return a;b=T(b);a.scheme=b;var c=0;for(let f=0;f<u().length&&c<60;f++){let g=u()[f],k=v(g);if(!k)continue;t(k)&&F(k)<.6&&
+(a.merged+=L(g,f));if(t(k))continue;if(f===u().length-1&&C(g)){a.squeezed=(a.squeezed||0)+1;continue}var d=Z(g);if(d.split){c++;a.splits.push({page:f+1,kind:d.kind});if(d=u()[f+1])a.merged+=L(d,f+1);!t(k)&&C(g)&&(a.squeezed=(a.squeezed||0)+1)}else C(g)?a.squeezed=(a.squeezed||0)+1:a.unsplittable++}var e=u();e.forEach((f,g)=>{g===e.length-1?(f.style.breakAfter="auto",f.style.pageBreakAfter="auto"):(f.style.removeProperty("break-after"),f.style.removeProperty("page-break-after"))});a.pagesAfter=e.length;
+(c||a.merged)&&b&&(a.footersRewritten=U(b));return a}function N(a){for(let b of Array.from(a||[])){if(b.type===CSSRule.MEDIA_RULE){a=b.media.mediaText;let c=a.split(",").map(d=>{d=d.trim();return/^(only\s+)?print\b/i.test(d)?d.replace(/^(only\s+)?print/i,"all"):/^(only\s+)?screen\b/i.test(d)||/^not\s+print\b/i.test(d)?"not all":d}).join(", ");c!==a&&(b.media.mediaText=c)}b.cssRules&&N(b.cssRules)}}function ba(a){for(let b of Array.from(a.styleSheets)){let c;try{c=b.cssRules}catch(d){continue}N(c)}}
+async function ca(a=300,b=2E3){r=document;await D();await new Promise(c=>{function d(){clearTimeout(e);clearTimeout(f);g.disconnect();c()}var e=setTimeout(d,a),f=setTimeout(d,b),g=new MutationObserver(()=>{clearTimeout(e);e=setTimeout(d,a)});g.observe(document.documentElement,{subtree:!0,attributes:!0,attributeFilter:["src","style"]})});await D()}function da(a){r=document;var b=u();if(!b.length)return!1;var c=b[0].parentNode;if(!b.every(f=>f.parentNode===c))return!1;a=Array.from(a.querySelectorAll(".page")).filter(E);
+if(!a.length)return!1;var d=b[b.length-1].nextSibling,e=document.createDocumentFragment();for(let f of a)e.appendChild(document.importNode(f,!0));b.forEach(f=>f.remove());c.insertBefore(e,d);return!0}function ea(a){var b=a.querySelector('style[data-bard-print-reset="true"]');b||(b=a.createElement("style"),b.setAttribute("data-bard-injected","true"),b.setAttribute("data-bard-print-reset","true"),b.textContent=":where(table) { font-size: inherit; line-height: inherit; font-weight: inherit; font-style: inherit; font-variant: inherit; } :where(.page) { width: 210mm; height: 297mm; } @media print { html, body { padding: 0 !important; margin: 0 !important; border: none !important; background: none !important; } .page { margin: 0 !important; border: none !important; break-after: page; page-break-after: always; } .page:last-of-type { break-after: auto !important; page-break-after: auto !important; } }",
+(a.head||a.documentElement).appendChild(b))}function O(a){var b=Array.from(a.querySelectorAll("style")).map(e=>e.textContent||"").join("\n").match(/@page\s*\{[^}]*\bsize\s*:\s*([^;!}]+)/i);if(b){var c=b[1].trim().replace(/\s+/g," "),d=b="";/^(?:a4\s+)?landscape$/i.test(c)?(b="297mm",d="210mm"):/^(?:a4\s+)?portrait$/i.test(c)||/^a4$/i.test(c)?(b="210mm",d="297mm"):/^letter\s+landscape$/i.test(c)?(b="11in",d="8.5in"):/^letter(?:\s+portrait)?$/i.test(c)?(b="8.5in",d="11in"):(c=c.split(" "),c.length===
+2&&/^[\d.]+(mm|cm|in|pt|px)$/i.test(c[0])&&/^[\d.]+(mm|cm|in|pt|px)$/i.test(c[1])&&(b=c[0],d=c[1]));b&&d&&(c=a.querySelector('style[data-bard-page-size-sync="true"]'),c||(c=a.createElement("style"),c.setAttribute("data-bard-injected","true"),c.setAttribute("data-bard-page-size-sync","true"),(a.head||a.documentElement).appendChild(c)),c.textContent=`.page { width: ${b} !important; height: ${d} !important; }`)}}async function fa(){ea(document);O(document);var a=document.createElement("iframe");a.setAttribute("aria-hidden",
+"true");a.setAttribute("tabindex","-1");a.style.cssText="position:fixed;left:-10000px;top:0;width:794px;height:1123px;border:0;visibility:hidden;pointer-events:none;";document.body.appendChild(a);try{let b=null;try{b=a.contentDocument}catch(h){b=null}if(!b){let h=performance.now(),m=await M(document);m.ms=Math.round(performance.now()-h);m.measuredInFrame=!1;m.applied=!!(m.splits.length||m.merged||m.squeezed||m.tablesFitted);return m}let c=document.documentElement.cloneNode(!0);c.querySelectorAll("script").forEach(h=>
+h.remove());c.removeAttribute("data-bard-pagination-done");b.replaceChild(b.adoptNode(c),b.documentElement);let d=Array.from(b.querySelectorAll('link[rel="stylesheet"]'));await Promise.all(d.map(h=>h.sheet?Promise.resolve():new Promise(m=>{h.addEventListener("load",m,{once:!0});h.addEventListener("error",m,{once:!0});setTimeout(m,1500)})));ba(b);O(b);let e=b.querySelector(".page");if(e&&b.defaultView){let h=b.defaultView.getComputedStyle(e),m=Math.round(parseFloat(h.width))||794,l=Math.round(parseFloat(h.height))||
+1123;m>100&&l>100&&(a.style.width=m+"px",a.style.height=l+"px")}let f=performance.now(),g=await M(b);g.ms=Math.round(performance.now()-f);g.measuredInFrame=!0;(g.splits.length||g.merged||g.squeezed||g.tablesFitted)&&da(b)&&(g.applied=!0);r=document;let k=u();k.forEach((h,m)=>{m===k.length-1?(h.style.breakAfter="auto",h.style.pageBreakAfter="auto"):(h.style.removeProperty("break-after"),h.style.removeProperty("page-break-after"))});return g}finally{a.remove(),r=document}}async function P(){var a=document.documentElement;
+try{if(r=document,u().length){await ca();var b=await fa(),c={};for(let e of b.splits)for(let f of e.kind.split("+"))c[f]=(c[f]||0)+1;b.merged&&(c["underflow-merge"]=b.merged);var d={pagesBefore:b.pagesBefore,pagesAfter:b.pagesAfter===void 0?b.pagesBefore:b.pagesAfter,splits:b.splits.length,kinds:c,unsplittable:b.unsplittable,footerScheme:!!b.scheme,footersRewritten:b.footersRewritten,applied:!!b.applied,measuredInFrame:!!b.measuredInFrame,ms:b.ms};window.__bardPagePaginatorReport=d;console.info("[bard-page-paginator]",
+JSON.stringify(d));a.setAttribute("data-bard-pagination-done","1")}else a.setAttribute("data-bard-pagination-done","skipped")}catch(e){console.error("[bard-page-paginator] failed",e),a.setAttribute("data-bard-pagination-done","error")}}if(!window.__bardPagePaginatorStarted){window.__bardPagePaginatorStarted=!0;var r=document,X=/^H[1-6]$/,y="latn arab arabext beng deva fullwide gujr guru khmr knda laoo mlym mymr orya tamldec telu thai tibt hanidec".split(" "),x=new Map;for(let a of y){let b;try{b=
+new Intl.NumberFormat("en-u-nu-"+a,{useGrouping:!1})}catch(c){continue}for(y=0;y<=9;y++){let c=b.format(y);[...c].length!==1||x.has(c)||x.set(c,{nu:a,v:y})}}var S=/^(m{0,3})(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/i;document.readyState==="complete"?P():window.addEventListener("load",P,{once:!0})}})();
+</script><script data-bard-injected="true">
+(function() {
+  async function fetchFifeImageBlobUsingAlr(urlString) {
+    if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+      throw new Error('Input URL is already a blob or data URL.');
+    }
+    var url = new URL(urlString, window.location.href);
+    url.searchParams.set('alr', 'yes');
+    for (var i = 0; i < 5; i++) {
+      var response = await fetch(url.toString(), {credentials: 'include'});
+      if (!response.ok) {
+        throw new Error('Fetch received not OK response: ' + response.status);
+      }
+      var contentType = response.headers.get('content-type');
+      if (!contentType || !contentType.startsWith('text/plain')) {
+        var blob = await response.blob();
+        if (blob.size > 0 && blob.type.startsWith('image/')) {
+          return blob;
+        }
+        throw new Error('Fetched blob is not a valid image.');
+      }
+      url = new URL(await response.text());
+    }
+    throw new Error('Exceeded maximum number of redirects.');
+  }
+
+  async function updateImageSourcesUsingAlr() {
+    var imgs = Array.from(document.querySelectorAll('img'));
+    await Promise.all(imgs.map(async function(img) {
+      if (img.src && img.src.includes('googleusercontent')) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(img.src);
+          img.src = URL.createObjectURL(blob);
+        } catch (e) {}
+      }
+    }));
+
+    var elements = document.querySelectorAll('[style*="googleusercontent"]');
+    var urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+    await Promise.all(Array.from(elements).map(async function(el) {
+      var bg = el.style.backgroundImage;
+      var match = bg ? bg.match(urlRegex) : null;
+      if (match && match[2]) {
+        try {
+          var blob = await fetchFifeImageBlobUsingAlr(match[2]);
+          var blobUrl = URL.createObjectURL(blob);
+          el.style.backgroundImage = bg.replace(match[2], blobUrl);
+        } catch (e) {}
+      }
+    }));
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', updateImageSourcesUsingAlr);
+  } else {
+    updateImageSourcesUsingAlr();
+  }
+})();
+</script></body></html>
